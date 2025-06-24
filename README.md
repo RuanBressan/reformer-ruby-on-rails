@@ -1,24 +1,33 @@
-# README
+# Reformer
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Este projeto faz parte do curso de Ruby on Rails do [The Odin Project](https://www.theodinproject.com), no módulo de **Formulários**.
 
-Things you may want to cover:
+O objetivo do projeto é aprender como funcionam os formulários no Rails, desde o HTML puro até o uso dos helpers `form_tag` e `form_with`, explorando também proteção contra CSRF, validações, e manipulação de parâmetros no controlador.
 
-* Ruby version
+### Funcionalidades implementadas
 
-* System dependencies
+- Criação de usuários com `username`, `email` e `password`
+- Formulários com HTML puro
+- Formulários usando `form_tag`
+- Formulários usando `form_with` com objetos
+- Validações de presença no modelo
+- Exibição de mensagens de erro
+- Edição de usuários existentes
 
-* Configuration
+### Como rodar o projeto
 
-* Database creation
+1. Clone o repositório:
+   git clone https://github.com/seu-usuario/reformer.git
+   cd reformer
 
-* Database initialization
+2. Instale as dependências: 
+  bundle install
 
-* How to run the test suite
+3. Configure o banco de dados:
+  rails db:migrate
 
-* Services (job queues, cache servers, search engines, etc.)
+4. Inicie o servidor:
+  rails server
 
-* Deployment instructions
 
-* ...
+
